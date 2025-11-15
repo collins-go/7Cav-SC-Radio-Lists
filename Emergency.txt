@@ -1,0 +1,9 @@
+Emergency Main|333
+Medical|333.001
+Extraction, Transport|333.002
+Combat support|333.003
+Refuel|333.004
+Emergency-A|333.005
+Emergency-B|333.006
+Emergency-C|333.007
+Emergency-D|333.008
