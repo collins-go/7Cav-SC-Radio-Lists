@@ -71,17 +71,17 @@
     "simul": false,
     "rtMode": 1,
   },
-  {
+    {
     "enc": true,
     "encKey": 0,
     "encMode": 1,
-    "freqMax": 4999000.0,
-    "freqMin": 4000000.0,
-    "freq": 4000000.0,
+    "freqMax": 5999999.0,
+    "freqMin": 5000000.0,
+    "freq": 5000000.0,
     "modulation": 1,
-    "name": "CIVnet",
-    "secFreq": 4000000,
-    "volume": 1.00,
+    "name": "PLATOONnet",
+    "secFreq": 5000000,
+    "volume": 0.00,
     "freqMode": 1,
     "volMode": 1,
     "expansion": false,
@@ -111,13 +111,13 @@
     "enc": true,
     "encKey": 0,
     "encMode": 1,
-    "freqMax": 5999999.0,
-    "freqMin": 5000000.0,
-    "freq": 5000000.0,
+    "freqMax": 4999000.0,
+    "freqMin": 4000000.0,
+    "freq": 4000000.0,
     "modulation": 1,
-    "name": "PLATOONnet",
-    "secFreq": 5000000,
-    "volume": 0.00,
+    "name": "CIVnet",
+    "secFreq": 4000000,
+    "volume": 1.00,
     "freqMode": 1,
     "volMode": 1,
     "expansion": false,
@@ -198,6 +198,7 @@
     "rtMode": 1,
   }
 ]
+
 
 
 
