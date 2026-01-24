@@ -25,7 +25,7 @@
     "freqMin": 1000.0,
     "freq": 1000.0,
     "modulation": 1,
-    "name": "FLEETNet",
+    "name": "FLEETnet",
     "secFreq": 1000,
     "volume": 1,
     "freqMode": 1,
@@ -43,7 +43,7 @@
     "freqMin": 2000.0,
     "freq": 2000.0,
     "modulation": 1,
-    "name": "CREWNet",
+    "name": "CREWnet",
     "secFreq": 2000,
     "volume": 1,
     "freqMode": 1,
@@ -199,4 +199,5 @@
     "rtMode": 1,
   }
 ]
+
 
