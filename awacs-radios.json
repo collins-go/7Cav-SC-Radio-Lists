@@ -107,6 +107,24 @@
     "simul": false,
     "rtMode": 1,
   },
+    {
+    "enc": true,
+    "encKey": 0,
+    "encMode": 1,
+    "freqMax": 5999999.0,
+    "freqMin": 5000000.0,
+    "freq": 5000000.0,
+    "modulation": 1,
+    "name": "PLATOONnet",
+    "secFreq": 5000000,
+    "volume": 0.00,
+    "freqMode": 1,
+    "volMode": 1,
+    "expansion": false,
+    "channel": -1,
+    "simul": false,
+    "rtMode": 1,
+  },
   {
     "enc": true,
     "encKey": 0,
@@ -162,25 +180,6 @@
     "rtMode": 1,
   },
   {
-    "enc": true,
-    "encKey": 0,
-    "encMode": 1,
-    "freqMax": 5000000.0,
-    "freqMin": 2000000.0,
-    "freq": 2000000.0,
-    "modulation": 1,
-    "name": "Extra-4",
-    "secFreq": 5000000,
-    "volume": 0.00,
-    "freqMode": 1,
-    "volMode": 1,
-    "expansion": false,
-    "channel": -1,
-    "simul": false,
-    "rtMode": 1,
-  },
-
-  {
     "enc": false,
     "encKey": 1,
     "encMode": 0,
@@ -199,5 +198,6 @@
     "rtMode": 1,
   }
 ]
+
 
 
